@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: #0e0e0e;
+  color: bisque;
+}
+
+html {
+  font-size: 16px;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  padding-top: 2.3rem;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+section img {
+  width: 33%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+section h1 {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-size: 5.8rem;
+  letter-spacing: -4px;
+  text-align: center;
+  line-height: 0.98;
+  margin-top: -20px;
+  margin-bottom: 2vw;
+}
+section p {
+  font-family: "Ubuntu", sans-serif;
+  text-align: center;
+  line-height: 1.4;
+  opacity: 0.85;
+  font-weight: 300;
+}
+
+#view2 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 6vw 1vw;
+}
+#view2 #marque {
+  display: flex;
+  justify-content: center;
+  width: 80%;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+#view2 #marque::after {
+  content: "";
+  height: 100%;
+  width: 10%;
+  background-image: linear-gradient(to right, transparent, #0e0e0e);
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+#view2 #marque::before {
+  content: "";
+  height: 100%;
+  width: 10%;
+  background-image: linear-gradient(to left, transparent, #0e0e0e);
+  z-index: 1;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+#view2 #marque .txt {
+  display: flex;
+  justify-content: center;
+  animation: marq 6s linear infinite both;
+  margin: 0;
+  padding: 0;
+}
+#view2 #marque .txt p {
+  padding: 0 3vw;
+  font-size: 3vw;
+}
+
+@keyframes marq {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+#box-about {
+  font-family: "Montserrat", sans-serif;
+  height: 40%;
+  width: 100%;
+  background-color: aquamarine;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr;
+  gap: 25px;
+  padding: 0vw 5vw;
+}
+#box-about .box {
+  background-color: #181716;
+  border-radius: 2px;
+  padding: 2.5vw 2vw 0vw 4vw;
+}
+#box-about .box p {
+  font-size: 1vw;
+  line-height: 1.6;
+  opacity: 0.7;
+}
+#box-about .box h3 {
+  font-weight: 300;
+  text-transform: uppercase;
+  padding: 0.3vw 0vw 0.3vw 0vw;
+}
+#box-about .box .box-design-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 2vw;
+}
+#box-about .box .box-design-link img {
+  fill: #ffe4c4;
+  rotate: 70;
+}
+
+@media (max-width: 600px) {
+  html {
+    font-size: 13px;
+  }
+  body {
+    background-color: #0e0e0e;
+    color: bisque;
+    padding: 0 5vw;
+  }
+  main {
+    width: 100%;
+    height: 100%;
+    padding-top: 4rem;
+  }
+  section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+  section img {
+    width: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  section h1 {
+    font-size: 5rem;
+    letter-spacing: -3px;
+    line-height: 1.15;
+    margin-top: -3px;
+    margin-bottom: 4vw;
+  }
+  section p {
+    font-size: 4vw;
+    line-height: 1.3;
+    opacity: 0.6;
+  }
+  section p br {
+    display: none;
+  }
+  #view2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 10vw 1vw;
+  }
+  #view2 #marque {
+    width: 100%;
+  }
+  #view2 #marque::after {
+    width: 25%;
+    right: -2%;
+    top: 0;
+  }
+  #view2 #marque::before {
+    width: 25%;
+    left: -2.5%;
+    top: 0;
+  }
+  #view2 #marque .txt p {
+    padding: 0 3vw;
+    font-size: 8vw;
+  }
+}/*# sourceMappingURL=style.css.map */
